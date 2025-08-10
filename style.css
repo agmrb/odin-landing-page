@@ -73,6 +73,7 @@
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
+    padding-bottom: 125px;
 
 }
 
@@ -99,4 +100,24 @@ ul {
 p {
     max-width: 200px;
     color: #5c687c;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    padding: 100px 200px;
+    min-width: 500px;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-style: italic;
+    color: #1F2937;
+    text-align: center;
+}
+
+.quote-name {
+    padding: 10px;
+    text-align: center;
+    padding-left: 100px;
+    font-weight: bold;
 }
