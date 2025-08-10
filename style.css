@@ -121,3 +121,34 @@ p {
     padding-left: 100px;
     font-weight: bold;
 }
+.sign-up {
+    background-color: #3882F6;
+    display: flex;
+    margin: 100px;
+    padding: 50px 100px;
+    border-radius: 10px;
+    justify-content: space-between;
+    color: #F9FAF8;
+    gap: 20px;
+    min-width: 700px;
+}
+.container-two {
+    display: flex;
+    flex-direction: column;
+}
+
+.cta-button {
+    border: 1px solid #F9FAF8;
+    color: #F9FAF8;
+    background-color: #3882F6;
+    padding: 0 50px;
+    max-width: 150px;
+    max-height: 30px;
+    border-radius: 5px;
+}
+
+.cta {
+    font-weight: bold;
+
+}
+
